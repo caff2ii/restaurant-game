@@ -1,0 +1,7 @@
+{
+  "name": "restaurant-city-3d",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
